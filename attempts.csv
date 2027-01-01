@@ -1,0 +1,2 @@
+date,scramble,solution,moves,method_notes,sticking_point
+2026-12-31,"F' L2 R2 B R2 D2 B2 F U R2 U' F2 D R U' R2 B' U' R2","D L R2 B2 D' L U' R F' D2 F L D' B D2 B F' D2 F L D2 F' D F B D B' D B D' B' D2 B' L B L' B D B' D B D2 B' L D L' D' L' F L F' D'",52,"Blockbuilding 1x2 -> 2x2 -> 2x2x2, extended to 2x2x3, pair to F2L-1; changed last-pair insertion to avoid dot OLL, reached OLL 5, used Sune to convert to OLL 33, PLL skip","Last pair insertion choice; OLL 5 not known"
